@@ -1,5 +1,5 @@
 -- name: [PET] Torchic
--- description: Torchic!
+-- description: Torchic, not in SM64Coopdx As a pet!
 
 if not _G.wpets then return end
 
